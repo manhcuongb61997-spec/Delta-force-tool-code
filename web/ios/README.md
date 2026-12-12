@@ -1,0 +1,2 @@
+# iOS Auto Redeem V3 beta
+Install Userscripts from App Store, enable Safari extension, open raw .user.js URL, install from extension popup. Allow access to Garena and the catalog host only. Open official Garena page and sign in manually. Enter a unique local profile name, sync codes, test one code first. Keep Safari foreground. Stop on verification or unknown response. No live iOS test yet. DOM selectors adapted under MIT; see repository licenses.
