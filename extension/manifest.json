@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Delta Force Hybrid V2",
+  "version": "2.0.0",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://manhcuongb61997-spec.github.io/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://redeem.df.garena.sg/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "Delta Force Hybrid",
+    "default_popup": "popup.html"
+  }
+}
